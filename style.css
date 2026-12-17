@@ -74,6 +74,8 @@ h4{font-size:20px;line-height:1.4}
 .cols.half{grid-template-columns:1fr 1fr;align-items:center}
 .cols.third{grid-template-columns:1fr 2fr;align-items:center}
 .cols.thirds{grid-template-columns:repeat(3,1fr)}
+.cols.thirds.singles{grid-template-columns:repeat(4,1fr);gap:24px}
+@media (max-width:1000px){.cols.thirds.singles{grid-template-columns:repeat(2,1fr)}}
 .imgtext{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .imgtext .media img{aspect-ratio:1;object-fit:cover;width:100%}
 .single img{aspect-ratio:1;object-fit:cover;width:100%;margin-bottom:18px}
@@ -238,6 +240,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .listen{margin-top:30px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px}
 .listen span{opacity:.75;margin-right:4px}
 .listen a{text-decoration:none;border:1px solid hsla(0,0%,100%,.3);border-radius:999px;padding:8px 18px;font-size:16px;min-height:44px;display:inline-flex;align-items:center}
+.listen a.ico{width:52px;height:52px;padding:0;justify-content:center}
+.listen a.ico svg{width:22px;height:22px;fill:currentColor}
 .listen a:hover{background:var(--button);border-color:var(--button);opacity:1}
 
 /* booking + press */
@@ -245,6 +249,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .small-note{font-size:15px;opacity:.8}
 .button+.button{margin-left:10px}
 @media (max-width:520px){.button+.button{margin:10px 0 0}}
+.press-list{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
+.press-list li{line-height:1.5}
 .press-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}
 .press-photo{margin:0}
 .press-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%}
